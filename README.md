@@ -1,5 +1,5 @@
 
-## Assignment No. 2(b) [ML L04 - Multiple Linear Regression]
+## Assignment No. 2(a) [ML L04 - Multiple Linear Regression]
 
 Submitted By : FH
 Date         : 26 June 2026
@@ -26,9 +26,9 @@ Dataset      : insuranceFH.csv (Kaggle)
 - MLAssgn2aFH.py
 - insuranceFH.csv
 - README.md
-- MLAss2(a)Output1FH.jpg
-- MLAss2(a)Output2FH.jpg
-- MLAss2(a)Output3FH.jpg
+- MLAss2(a)Output1FH.png
+- MLAss2(a)Outpu2FH.png
+- MLAss2(a)Output3FH.png
 - BoxplotBMLFH.png
 - CountplotBMLFH.png
 - HeatmapBMLFH.png
